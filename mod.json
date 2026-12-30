@@ -1,0 +1,11 @@
+{
+  "id": "amethyst.node-ids",
+  "name": "Node IDs",
+  "version": "1.0.1",
+  "developer": "Amethyst Team",
+  "description": "Gives the game's buttons and labels names, so other mods can find them. Does nothing by itself.",
+  "amethyst": 1,
+  "source": "https://github.com/gmdamethyst/node-ids",
+  "network": [],
+  "settings": []
+}
